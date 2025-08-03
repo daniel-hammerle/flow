@@ -1,4 +1,4 @@
-package com.github.danielhammerle.flow;
+package io.github.danielhammerle.flow;
 
 import org.bukkit.plugin.java.JavaPlugin;
 

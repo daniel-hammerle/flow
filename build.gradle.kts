@@ -1,8 +1,9 @@
 plugins {
-    id("java")
+    `java-library`
+    `maven-publish`
+    signing
 }
-
-group = "at.daniel.flow"
+group = "io.github.daniel-hammerle"
 version = "1.0-SNAPSHOT"
 
 repositories {

@@ -1,7 +1,7 @@
-package com.github.danielhammerle.flow.util;
+package io.github.danielhammerle.flow.util;
 
-import com.github.danielhammerle.flow.Ctx;
-import com.github.danielhammerle.flow.Flow;
+import io.github.danielhammerle.flow.Ctx;
+import io.github.danielhammerle.flow.Flow;
 import org.bukkit.GameMode;
 import org.bukkit.entity.Player;
 import org.bukkit.inventory.ItemStack;

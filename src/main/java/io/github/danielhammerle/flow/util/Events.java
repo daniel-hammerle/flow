@@ -1,8 +1,8 @@
-package com.github.danielhammerle.flow.util;
+package io.github.danielhammerle.flow.util;
 
-import com.github.danielhammerle.flow.Ctx;
-import com.github.danielhammerle.flow.EventHandle;
-import com.github.danielhammerle.flow.Flow;
+import io.github.danielhammerle.flow.Ctx;
+import io.github.danielhammerle.flow.EventHandle;
+import io.github.danielhammerle.flow.Flow;
 import org.bukkit.event.Event;
 import org.bukkit.plugin.java.JavaPlugin;
 

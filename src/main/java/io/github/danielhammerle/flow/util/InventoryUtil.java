@@ -1,6 +1,6 @@
-package com.github.danielhammerle.flow.util;
+package io.github.danielhammerle.flow.util;
 
-import com.github.danielhammerle.flow.Ctx;
+import io.github.danielhammerle.flow.Ctx;
 import org.bukkit.inventory.Inventory;
 
 public class InventoryUtil {

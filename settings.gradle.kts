@@ -1,1 +1,1 @@
-rootProject.name = "FlowLib"
+rootProject.name = "flow"
